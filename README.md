@@ -1,7 +1,5 @@
-### Jovy Zhou
+### hey, i'm jovy 👋
 
-Engineer at [Petra Labs](https://petralabs.com). Building the attribution and experimentation layer for AI search: a full-stack platform that simulates AI models at scale.
+engineer at [petra labs](https://petralabs.com), where i build the attribution and experimentation layer for AI search (lots of simulating AI models at scale).
 
-BA/MS in CS, Northwestern.
-
-[jovyzhou.com](https://jovyzhou.com)
+northwestern cs grad (BA/MS). say hi at [jovyzhou.com](https://jovyzhou.com)
